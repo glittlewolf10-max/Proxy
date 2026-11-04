@@ -27,3 +27,4 @@ I'm studying for Spanish class. I have a bad memory, so build every study tool a
 - Saludos y despedidas (29 greetings): https://claude.ai/artifact/CoJRxacgaEAMSAc9eeXemv
 - El tiempo (10 weather expressions): https://claude.ai/artifact/AunHDFba15tFJgU6xv2zq3
 - Vocabulario preliminar, Reporteros 1 (108 words in 7 sections): https://claude.ai/artifact/VEBq1aMrGvW6EeuqFzAWzj
+- Words 1–42 of Reporteros 1 (class objects, occupations, lunes, martes): https://claude.ai/artifact/BwnVGaxakvXfutgZDjGwWY
