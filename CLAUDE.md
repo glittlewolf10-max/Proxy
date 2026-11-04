@@ -4,12 +4,12 @@ I'm studying for Spanish class. I have a bad memory, so build every study tool a
 
 ## My study method
 
-1. Split the list into **groups of 5**, in the same order as my class sheet. If the last group would have only 1 item, fold it into the group before it.
-2. **Study one item at a time.** Show the prompt (picture, map location or English) together with the Spanish answer, and have me type it once before the next one appears. Don't show the whole group at once.
+1. Split the list into **sets of about 5** (4 or 5 each, never 1). **Balance the sets so each one is easy to remember:** mix long and short words, and never put a bunch of big words in one set. Keep each part of the sheet together (for example class objects, then occupations), and keep lists that have a natural order, like days and months, in that order.
+2. **Study one item at a time.** Show the prompt (picture, map location or English) together with the Spanish answer, and have me type it once before the next one appears. Don't show the whole set at once.
 3. **Quiz one item at a time from memory.** Show only that one item. On a map, highlight only that one country and gray out everything else, with no other numbers or names.
 4. **When I miss, show the answer and make me type it in** before I can move on.
-5. **If a pass through the group had any mistake, repeat the whole group** in mixed order until I get one pass with no mistakes. Only then move on to the next 5.
-6. After the last group, do a round with **everything together** (same rules), then offer a **full test**.
+5. **If a pass through the set had any mistake, repeat the whole group** in mixed order until I get one pass with no mistakes. Only then move on to the next set.
+6. After the last set, do a round with **everything together** (same rules), then offer a **full test**.
 
 ## Other preferences
 
@@ -27,4 +27,4 @@ I'm studying for Spanish class. I have a bad memory, so build every study tool a
 - Saludos y despedidas (29 greetings): https://claude.ai/artifact/CoJRxacgaEAMSAc9eeXemv
 - El tiempo (10 weather expressions): https://claude.ai/artifact/AunHDFba15tFJgU6xv2zq3
 - Vocabulario preliminar, Reporteros 1 (108 words in 7 sections): https://claude.ai/artifact/VEBq1aMrGvW6EeuqFzAWzj
-- Words 1–42 of Reporteros 1 (class objects, occupations, lunes, martes): https://claude.ai/artifact/BwnVGaxakvXfutgZDjGwWY
+- Words 1–42 of Reporteros 1, in 9 balanced sets: https://claude.ai/artifact/BwnVGaxakvXfutgZDjGwWY
