@@ -8,7 +8,7 @@ I'm studying for Spanish class. I have a bad memory, so build every study tool a
 2. **Study one item at a time.** Show the prompt (picture, map location or English) together with the Spanish answer, and have me type it once before the next one appears. Don't show the whole set at once.
 3. **Quiz one item at a time from memory.** Show only that one item. On a map, highlight only that one country and gray out everything else, with no other numbers or names.
 4. **When I miss, show the answer and make me type it in** before I can move on.
-5. **If a pass through the set had any mistake, repeat the whole group** in mixed order until I get one pass with no mistakes. Only then move on to the next set.
+5. **If a pass through the set had any mistake, repeat the whole set** in mixed order until I get one pass with no mistakes. Only then move on to the next set.
 6. After the last set, do a round with **everything together** (same rules), then offer a **full test**.
 
 ## Other preferences
