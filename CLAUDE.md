@@ -29,3 +29,4 @@ I'm studying for Spanish class. I have a bad memory, so build every study tool a
 - Vocabulario preliminar, Reporteros 1 (108 words in 7 sections): https://claude.ai/artifact/VEBq1aMrGvW6EeuqFzAWzj
 - Words 1–42 of Reporteros 1, in 9 balanced sets: https://claude.ai/artifact/BwnVGaxakvXfutgZDjGwWY
 - Classroom objects test (28 words, 6 balanced sets): https://claude.ai/artifact/VDH4mgJGQZT4TDkR1Nv3Go
+- Verbs (16 verbs: English → Spanish, then Spanish → English): https://claude.ai/artifact/KbJ7fRz3LVUaEsW7y1m2pS
